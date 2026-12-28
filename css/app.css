@@ -52,3 +52,4 @@ a { color: var(--info); text-underline-offset: 3px; overflow-wrap: anywhere; }
 @media (max-width: 899px) { #mode:not(.hide) ~ #toasts { margin-top: 62px; } }
 @media (min-width: 900px) { #toasts { bottom: auto; top: 92px; right: 62px; } #menu button, #menu button.x { height: clamp(38px, calc((100vh - 86px) / 18), 50px); padding: 2px; gap: 0; } }
 @media (max-width: 380px) { #flag { padding-left: 8px !important; padding-right: 6px !important; gap: 6px; } #clock > button { padding-left: 8px; padding-right: 8px; min-width: 38px; } }
+#dlg .box:focus { outline: none; }
