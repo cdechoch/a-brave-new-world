@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A Brave New World</title>
+<meta name="description" content="A grand strategy game set on 1 January 2027, with a sourced world and no server.">
+<meta name="theme-color" content="#20282b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<canvas id="map" aria-hidden="true"></canvas>
+<canvas id="over" aria-label="World map" role="img"></canvas>
+<div id="top" class="hide"></div>
+<div id="alerts" class="hide"></div>
+<div id="tools" class="hide"></div>
+<div id="mode" class="hide" role="status"></div>
+<section id="panel" class="hide"><header><h2 id="pt"></h2><button id="px" aria-label="Close panel"><svg class="i" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header><nav class="tabs hide" id="ptabs"></nav><div id="pbody"></div></section>
+<div id="card" class="hide"></div>
+<nav id="menu" class="hide" aria-label="Main menu"></nav>
+<div id="start" class="hide"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="tip" class="hide" role="tooltip"></div>
+<div id="dlg" class="hide"></div>
+<div id="load"><h1>A Brave New World</h1><p class="dim">Loading the map and sources</p><div class="bar"><i style="width:15%"></i></div></div>
+<script type="module" src="js/ui/app.js"></script>
+</body>
+</html>
